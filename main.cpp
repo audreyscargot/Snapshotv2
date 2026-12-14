@@ -25,7 +25,7 @@ int main() {
         else {
             std::cout << "Failed to load" << std::endl;
         }
-        std::cout << "update file, then press enter to reload" << std::endl;
+        std::cout << "update file, then write anything to reload" << std::endl;
     }
     while (std::getline(std::cin, line));
     return 0;
